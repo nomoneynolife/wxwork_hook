@@ -5,8 +5,6 @@
 
 > 🙏 本项目底层 Hook、注入器、HTTP 协议、特征码扫描与偏移表全部来自开源项目 **[wxwork-hook](https://github.com/WindySha/wxwork-hook)**，感谢作者的净室实现与无私分享。没有它就没有这个项目。
 
-![界面预览](show.png)
-
 ---
 
 ## ✨ 功能特性
