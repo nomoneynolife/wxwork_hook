@@ -2,13 +2,6 @@
 
 基于 [WindySha/wxwork-hook](https://github.com/WindySha/wxwork-hook)   
 
-## 🙏 致谢
-
-- **[WindySha/wxwork-hook](https://github.com/WindySha/wxwork-hook)** —— 本项目的基石。从注入器、HTTP 控制接口、消息回调，到 MinHook 封装、特征码扫描、`offsets.json` 版本化偏移表，再到完整的中文文档（`PROTOCOL.md` / `RE_FINDINGS.md` / `OFFSET_DISCOVERY.md` / `RUNTIME_TEST_RUNBOOK.md`），全部来自这个优秀的开源项目。感谢作者的净室实现与持续研究，让后来者不必从零啃二进制。
-- 上游所依赖的开源库：[cpp-httplib](https://github.com/yhirose/cpp-httplib)、[nlohmann/json](https://github.com/nlohmann/json)、[MinHook](https://github.com/TsudaKageyu/minhook)。
-
-如果这个 README 或本项目对你有帮助，请先给上游 wxwork-hook 点个 Star。
-
 ---
 
 ## ⚠️ 免责声明
